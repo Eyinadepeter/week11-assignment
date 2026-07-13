@@ -18,7 +18,7 @@ function CourseCard({ course }) {
       <p className="duration">⏱ {course.duration}</p>
 
       <span className="view-course">
-        View Course →
+        View Course 
       </span>
     </Link>
   );
