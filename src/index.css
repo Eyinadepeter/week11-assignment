@@ -1,0 +1,277 @@
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #4f46e5;
+  --secondary: #eef2ff;
+  --success: #16a34a;
+  --success-bg: #dcfce7;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --background: #f8fafc;
+  --white: #ffffff;
+  --border: #e5e7eb;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1100px, 90%);
+  margin: auto;
+}
+
+/* Navbar */
+
+.navbar {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--muted);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  background: var(--secondary);
+}
+
+.nav-link.active {
+  background: var(--primary);
+  color: white;
+}
+
+/* Hero */
+
+.hero {
+  background: linear-gradient(135deg, #4338ca, #6366f1);
+  color: white;
+  padding: 5rem 0;
+  text-align: center;
+}
+
+.hero-tag {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  opacity: 0.9;
+  margin-bottom: 1rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  margin-bottom: 1rem;
+}
+
+.hero-text {
+  max-width: 650px;
+  margin: auto;
+  opacity: 0.95;
+}
+
+/* Section */
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 3rem 0 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Grid */
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+/* Card */
+
+.course-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 16px;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+  transition: .3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.course-card:hover {
+  transform: translateY(-8px);
+}
+
+.course-card h3 {
+  margin: 1rem 0;
+  font-size: 1.2rem;
+}
+
+.duration {
+  color: var(--muted);
+  margin-bottom: 1.2rem;
+}
+
+.view-course {
+  margin-top: auto;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* Badge */
+
+.badge {
+  width: fit-content;
+  padding: .35rem .9rem;
+  border-radius: 999px;
+  font-size: .8rem;
+  font-weight: 700;
+}
+
+.beginner {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.intermediate {
+  background: var(--secondary);
+  color: var(--primary);
+}
+
+/* Detail */
+
+.detail-page {
+  padding: 3rem 0;
+}
+
+.detail-page h1 {
+  margin: 1rem 0;
+}
+
+.description {
+  margin: 2rem 0;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+}
+
+.topics {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.topics li {
+  background: white;
+  padding: 1rem;
+  margin-bottom: .8rem;
+  border-radius: 10px;
+}
+
+/* Buttons */
+
+.back-btn,
+.home-btn {
+  display: inline-block;
+  padding: .8rem 1.4rem;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  text-decoration: none;
+  cursor: pointer;
+  margin-bottom: 2rem;
+}
+
+.back-btn:hover,
+.home-btn:hover {
+  opacity: .9;
+}
+
+/* Empty / 404 */
+
+.empty-state,
+.not-found-page {
+  text-align: center;
+  padding: 5rem 1rem;
+}
+
+.error-code {
+  font-size: 5rem;
+  color: var(--primary);
+}
+
+/* Footer */
+
+.footer {
+  background: white;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 2rem;
+  color: var(--muted);
+  margin-top: 3rem;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    height: auto;
+    padding: 1rem 0;
+  }
+
+  .nav-links {
+    margin-top: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 4rem 1rem;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
